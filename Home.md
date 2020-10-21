@@ -5,7 +5,7 @@ Here is a minimal usage to create the hexagonal grid of about 10x10 hexagons, wi
 ### Usage:
 
 ```sh
-import hexalattice
+from hexalattice.hexalattice import *
 hex_centers, _ = create_hex_grid(n=100)
 centers_x = hex_centers[:, 0]
 centers_x = hex_centers[:, 1]

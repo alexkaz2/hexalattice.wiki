@@ -26,8 +26,7 @@ plot_single_lattice_custom_colors(x_hex_coords, y_hex_coords,
                                       edge_color=colors,
                                       min_diam=0.9,
                                       plotting_gap=0.05,
-                                      rotate_deg=0,
-                                      h_ax=axs[1])
+                                      rotate_deg=0)
 plt.show()
 ```
 

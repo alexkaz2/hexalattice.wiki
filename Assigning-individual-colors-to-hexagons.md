@@ -13,7 +13,8 @@ y_hex_coords = hex_centers[:, 1]
    1. Type = nd.array (e.g. created by `colors = np.zeros([50, 3])`)
    2. Number of rows equals to number of hexagons
    3. Each row represent valid RGB triplet (e.g. [0.3, 0.1, 1]).
-Or sample colors from an image by:
+
+   Or sample colors from an image by:
 ```sh
 image_path = 'example_image.jpg'     # Works with .png, .jpg, .tif
 colors = sample_colors_from_image_by_grid(image_path, x_hex_coords, y_hex_coords)

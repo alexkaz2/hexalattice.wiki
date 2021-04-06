@@ -21,7 +21,7 @@ colors = sample_colors_from_image_by_grid(image_path, x_hex_coords, y_hex_coords
 
 3. Plot the hexagonal lattice with custom colors:
 ```sh
-plot_single_lattice_custom_colors(x_hex_coords, hy_hex_coords,
+plot_single_lattice_custom_colors(x_hex_coords, y_hex_coords,
                                       face_color=colors,
                                       edge_color=colors,
                                       min_diam=0.9,

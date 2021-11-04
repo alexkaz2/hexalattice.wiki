@@ -45,3 +45,33 @@ The fifth image is expected to be:
 <p align="center">
   <img width="1200" src="https://github.com/alexkaz2/hexalattice/blob/master/example_hexagonal_lattices/colored_lattice_from_image.png" hspace="10"/>
 </p> 
+
+The code that generates it is:
+```sh
+plot_single_lattice_custom_colors(hex_centers[:, 0], hex_centers[:, 1],
+                                  face_color=colors,
+                                  edge_color=colors,
+                                  min_diam=1.,
+                                  plotting_gap=0,
+                                  rotate_deg=0,
+                                  line_width=0.3,
+                                  h_ax=axs[0, 1])
+
+plot_single_lattice_custom_colors(hex_centers[:, 0], hex_centers[:, 1],
+                                  face_color=colors,
+                                  edge_color=colors*0,
+                                  min_diam=1.,
+                                  plotting_gap=0,
+                                  rotate_deg=0,
+                                  line_width=1.,
+                                  h_ax=axs[1, 0])
+
+plot_single_lattice_custom_colors(hex_centers[:, 0], hex_centers[:, 1],
+                                  face_color=colors,
+                                  edge_color=colors*0,
+                                  min_diam=1.,
+                                  plotting_gap=0,
+                                  rotate_deg=0,
+                                  line_width=0.1,
+                                  h_ax=axs[1, 1])
+'''
